@@ -1,0 +1,18 @@
+{
+  "name": "credbloom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CredBloom: an educational, experimental alternative-credit-evidence prototype. Not a lender or credit bureau.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "proxy": "node server/credbloom-ai-proxy.js",
+    "split": "node scripts/split.js",
+    "build": "node scripts/build.js",
+    "verify": "node scripts/verify.js",
+    "test": "node --test server/test/proxy.test.js",
+    "check": "node --check server/credbloom-ai-proxy.js && node --check scripts/split.js && node --check scripts/build.js && node --check scripts/verify.js && node --check scripts/serve.js",
+    "ci": "npm run check && npm run verify && npm test"
+  }
+}

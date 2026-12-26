@@ -1,0 +1,1 @@
+/* Set to the URL of your own AI backend (see credbloom-ai-proxy.js). Leave empty to use the rule-based fallback. */window.CREDBLOOM_API_BASE="";
